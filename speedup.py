@@ -180,7 +180,7 @@ def get_cuda_arch_list():
         print(f"[ComfyUI-SAM3] Detected GPU: {device_name} (compute capability {compute_cap})")
 
         # Check if GPU is too new for current PyTorch version
-        if major >= 12:
+        if major >= 13:
             print("=" * 80)
             print(f"[ComfyUI-SAM3] [ERROR] GPU compute capability {compute_cap} (sm_{major}{minor}) is not supported")
             print(f"[ComfyUI-SAM3] Current PyTorch version does not support Blackwell architecture (RTX 50-series)")

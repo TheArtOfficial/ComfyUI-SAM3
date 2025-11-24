@@ -205,3 +205,12 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# Local build artifacts
+build/
+dist/
+bdist/
+
+# Local extension repositories that are tracked separately
+cc_torch/
+torch_generic_nms/
